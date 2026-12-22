@@ -1,0 +1,44 @@
+/* Mango Drift GP page shell: dark sunset backdrop, centred 16:9 stage. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(1200px 700px at 50% 18%, #3b1d5e 0%, #1c1038 55%, #0d0820 100%);
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  color: #fff7e8;
+}
+#stage { width: min(1280px, 98vw); }
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 4px rgba(255, 183, 71, 0.35);
+  background: #79c25f;
+  cursor: pointer;
+}
+#bar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 6px 2px;
+  flex-wrap: wrap;
+}
+#bar-title { font-weight: 900; letter-spacing: 0.06em; color: #ffb347; }
+#bar-help { flex: 1; font-size: 14px; opacity: 0.85; }
+#bar button {
+  font: inherit;
+  font-weight: 700;
+  font-size: 14px;
+  color: #2a1600;
+  background: linear-gradient(#ffd98a, #ffb347);
+  border: 0;
+  border-radius: 999px;
+  padding: 7px 16px;
+  cursor: pointer;
+  box-shadow: 0 3px 0 #b96a00;
+}
+#bar button:active { transform: translateY(2px); box-shadow: 0 1px 0 #b96a00; }
